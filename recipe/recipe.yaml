@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.8.0"
+  version: "2.9.1"
 
 package:
   name: pycasbin
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pycasbin/pycasbin-${{ version }}.tar.gz
-  sha256: 2615c8940d58caf03c9206246d9499209fd520448c682d2f2ca101c41d9b0aee
+  sha256: fb960d2c690d84fe1d02b164359ef38d25fb51d75c8d856f02a6e59efc4144b7
 
 build:
   number: 0
@@ -35,8 +35,8 @@ tests:
         - casbin
       pip_check: true
       python_version:
-      - ${{ python_min }}.*
-      - "*"
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: An authorization library that supports access control models like ACL, RBAC, ABAC in Python
